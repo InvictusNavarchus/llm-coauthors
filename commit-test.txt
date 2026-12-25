@@ -10,3 +10,4 @@ testing z.ai
 testing codex
 testing claude
 testing noreply@google.com
+testing gemini-cli[bot]
