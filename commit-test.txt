@@ -12,3 +12,4 @@ testing claude
 testing noreply@google.com
 testing gemini-cli[bot]
 testing gemini-code-assist user account
+testing gemini-code-assist[bot] with custom model name
