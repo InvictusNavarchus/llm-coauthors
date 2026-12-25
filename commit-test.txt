@@ -11,3 +11,4 @@ testing codex
 testing claude
 testing noreply@google.com
 testing gemini-cli[bot]
+testing gemini-code-assist user account
